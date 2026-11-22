@@ -21,7 +21,7 @@ Project-AceIS is guided by the KISS principles of Project-KISS. Its vision empha
 
 A coordination layer for local models and development tools.
 
-[Explore the LAF 0.0.1 source preview](/products/laf/)
+[Explore Local AI Fabric](/products/laf/)
 
 ## How philosophy and product relate
 

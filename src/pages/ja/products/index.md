@@ -21,7 +21,7 @@ Project-AceISは、Project-KISSのKISS理念に基づく研究開発プロジェ
 
 ローカルモデルを開発作業につなぐ調整レイヤーです。
 
-[LAF 0.0.1 ソースプレビュー](/ja/products/laf/)
+[Local AI Fabricについて](/ja/products/laf/)
 
 ## 理念とプロダクトの関係
 

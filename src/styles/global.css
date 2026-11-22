@@ -197,3 +197,10 @@
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
   @media print { .main-nav, .header-tools, .document-aside, .site-footer, .hero-actions { display: none; } .wrap { width: 100%; } .hero, .document-body { display: block; } .brand-map { display: none; } a { color: inherit; } }
 }
+
+.laf-flow { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--line); background: var(--wash); }
+.laf-flow figcaption { font-weight: 700; }
+.laf-flow ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .75rem; padding-inline-start: 1.75rem; margin-block: .75rem 0; }
+.laf-flow li { padding-inline-end: .5rem; }
+.laf-flow li::marker { font-weight: 700; }
+.laf-flow li span { display: block; }
