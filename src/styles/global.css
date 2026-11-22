@@ -54,6 +54,7 @@
   .principles p { color: var(--muted); font-size: .95rem; overflow-wrap: anywhere; }
   .product-feature { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); border: 1px solid var(--line); }
   .product-feature .product-art { display: flex; align-items: center; justify-content: center; padding: 3rem; background: var(--wash); }
+  .laf-preview { margin-block-start: 1.25rem; }
   .product-art img { width: 205px; object-fit: contain; }
   .product-copy { padding: 3.5rem; }
   .product-copy h3 { font-size: clamp(2rem, 3.5vw, 3rem); margin-block: .8rem 1.2rem; }

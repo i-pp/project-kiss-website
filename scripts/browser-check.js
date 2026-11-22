@@ -5,7 +5,7 @@ async (page) => {
   if (!['127.0.0.1', 'localhost'].includes(new URL(base).hostname)) {
     throw new Error('Browser checks require an explicitly local preview.');
   }
-  const slugs = ['', 'philosophy/', 'products/', 'products/aceis/', 'roadmap/', 'docs/', 'contributing/'];
+  const slugs = ['', 'philosophy/', 'products/', 'products/aceis/', 'products/laf/', 'roadmap/', 'docs/', 'contributing/'];
   const paths = ['', 'ja/'].flatMap(prefix => slugs.map(slug => `/${prefix}${slug}`)).concat('/404.html');
   const failures = [];
   const consoleErrors = [];

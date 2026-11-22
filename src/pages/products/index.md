@@ -17,6 +17,12 @@ Project-AceIS is guided by the KISS principles of Project-KISS. Its vision empha
 
 > This is a vision and a set of development goals. It is not a statement of delivered features, performance guarantees, or a release schedule.
 
+## Local AI Fabric (LAF)
+
+A coordination layer for local models and development tools.
+
+[Explore the LAF 0.0.1 source preview](/products/laf/)
+
 ## How philosophy and product relate
 
 Project-KISS defines the engineering principles used to approach a problem. Project-AceIS has a specific research and development scope within that broader philosophy.

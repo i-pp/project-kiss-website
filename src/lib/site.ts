@@ -7,6 +7,7 @@ export const navigation = [
   { path: 'philosophy/', en: 'Philosophy', ja: '理念' },
   { path: 'products/', en: 'Products', ja: 'プロダクト' },
   { path: 'products/aceis/', en: 'AceIS', ja: 'AceIS' },
+  { path: 'products/laf/', en: 'LAF', ja: 'LAF' },
   { path: 'roadmap/', en: 'Roadmap', ja: 'ロードマップ' },
   { path: 'docs/', en: 'Docs', ja: 'ドキュメント' },
   { path: 'contributing/', en: 'Contributing', ja: '参加する' },

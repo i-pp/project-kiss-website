@@ -12,9 +12,10 @@ from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 ORIGIN = "https://kiss.i-pp.co.jp"
-ROUTES = ("", "philosophy/", "products/", "products/aceis/", "roadmap/", "docs/", "contributing/")
+ROUTES = ("", "philosophy/", "products/", "products/aceis/", "products/laf/", "roadmap/", "docs/", "contributing/")
 ASSETS = {
     "project-kiss.png": ("a068c475fe999657d3b8de50c59fd33caca8ade74e88dd36954b48ff286253c9", (800, 840)),
+    "laf-neural-fabric.png": ("1b57976cbdb79f8a24f645cfa4c7f2f4525967d33b20a2025a319750ec65f86f", (512, 512)),
     "project-aceis.png": ("91432ca2c89cfcc318865a8908916cdd5b43d9764bde6bd1cda1830a4e1bd088", (896, 856)),
 }
 
@@ -188,7 +189,7 @@ def check_site(root, external=False):
     try:
         tree = ET.parse(root / "sitemap.xml")
         locations = [element.text for element in tree.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        if set(locations) != {ORIGIN + route for route in expected_routes - {"/404.html"}} or len(locations) != 14:
+        if set(locations) != {ORIGIN + route for route in expected_routes - {"/404.html"}} or len(locations) != 2 * len(ROUTES):
             errors.append("sitemap does not match the language pairs")
     except (OSError, ET.ParseError):
         errors.append("missing or invalid sitemap")
@@ -208,7 +209,7 @@ def main():
     errors, pages, references, externals = check_site(args.root, args.external)
     for error in errors:
         print(error, file=sys.stderr)
-    print(f"{'FAIL' if errors else 'PASS'}: {pages} pages; {references} references; 7 language pairs; 2 original logo hashes; {externals} external URLs {'checked live' if args.external else 'not fetched'}")
+    print(f"{'FAIL' if errors else 'PASS'}: {pages} pages; {references} references; {len(ROUTES)} language pairs; {len(ASSETS)} original logo hashes; {externals} external URLs {'checked live' if args.external else 'not fetched'}")
     return 1 if errors else 0
 
 
